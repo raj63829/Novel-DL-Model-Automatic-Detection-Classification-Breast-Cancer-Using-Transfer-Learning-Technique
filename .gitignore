@@ -1,0 +1,47 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+ENV/local/
+ENV/bin/
+
+# Large Datasets and Archives
+# GitHub has a 100MB limit; these files exceed or approach that limit and are local data
+all-mias.tar.gz
+all_mias_scans.h5
+all-mias/
+Dataset_BUSI_with_GT/
+MIAS/
+
+# Database files (local SQLite storage)
+*.db
+*.sqlite
+*.sqlite3
+
+# Trained Model Weights / Saved Models
+# Usually stored externally; they are large binary files
+*.h5
+*.hdf5
+*.pkl
+*.pickle
+*.pt
+*.pth
+*.onnx
+
+# Temporary UI / GUI generated files
+gui/temp_*.png
+temp_*.png
+temp_*.jpg
+temp_*.jpeg
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
